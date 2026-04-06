@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Discovery App - EG04</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <h1>🎬 MovieDB</h1>
+        <nav>
+          <a href="index.html">Trang chủ</a>
+          <a href="231A010706_trangialac_bt34.html">Bài tập 34</a>
+          <a href="mota.html">Mô tả</a>
+        </nav>
+        <button id="theme-toggle" class="btn-toggle">Chế độ tối</button>
+      </div>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <div class="filter-group">
+          <h3>Tìm kiếm</h3>
+          <input type="text" id="search-input" placeholder="Nhập tên phim..." />
+        </div>
+
+        <div class="filter-group">
+          <h3>Thể loại</h3>
+          <div id="genre-filters"></div>
+        </div>
+      </aside>
+
+      <main id="movie-grid" class="main-content"></main>
+    </div>
+
+    <div id="movie-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
